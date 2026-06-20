@@ -1,0 +1,15 @@
+﻿Day,Weather,Temp,Humidity,Wind,Status
+Day 1,Sunny,Hot,High,weak,no
+Day 2,Sunny,Hot,High,Strong,no
+Day 3,overcast,Hot,High,Weak,yes
+Day 4,Rain,mild,High,weak,yes
+Day 5,Rain,Cool,Normal,weak,yes
+Day 6,Rain,Cool,Normal,Strong,no
+Day 7,overcast,Cool,Normal,Strong,yes
+Day 8,sunny,mild,High,weak,no
+Day 9,Sunny,Cool,normal,weak,yes
+Day 10,Rain,mild,Normal,weak,yes
+Day 11,sunny,mild,Normal,Strong,yes
+Day 12,overcast,mild,High,strong,yes
+Day 13,overcast,Hot,Normal,weak,yes
+Day 14,Rain,mild,High,Strong,no
